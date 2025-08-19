@@ -1,0 +1,252 @@
+:root {
+  --bg-light: #f5ebe0;        /* marrom clarinho */
+  --text-dark: #4b2e2b;       /* marrom escuro elegante */
+  --btn-bg: #4b2e2b;          /* marrom escuro para botões */
+  --btn-hover: #3a1f1c;       /* hover mais escuro */
+  --btn-text: #f5ebe0;        /* texto dos botões */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.main-header {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  padding: 20px 0;
+  border-bottom: 2px solid var(--text-dark);
+}
+
+.main-header .logo {
+  height: 60px;
+}
+
+.main-header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.main-header nav a {
+  color: var(--text-dark);
+  text-decoration: none;
+  font-weight: 600;
+  padding-bottom: 3px;
+}
+
+.main-header nav .active {
+  border-bottom: 2px solid var(--text-dark);
+}
+
+.hero {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  padding: 15px 30px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+  text-decoration: none;
+}
+
+.btn-primary:hover {
+  background-color: var(--btn-hover);
+  color: var(--btn-text);
+}
+
+.products {
+  padding: 80px 20px;
+}
+
+.products h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: #fff0eb;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 400px; /* Agora bem maior */
+  object-fit: cover;
+  display: block;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+ 
+.card-desc {
+  font-size: 1rem;
+  padding: 10px 20px 0;
+  color: #5a3b34; /* marrom discreto */
+  font-style: italic;
+}
+
+
+
+.card h2 {
+  font-size: 1.5rem;
+  margin: 15px 0;
+}
+
+.card .price {
+  font-size: 1.2rem;
+  color: var(--text-dark);
+  margin-bottom: 15px;
+}
+
+.btn-secundary {
+  display: inline-block;
+  margin-bottom: 15px;
+  padding: 12px 25px;
+  color: var(--btn-text);
+  background-color: var(--btn-bg);
+  border: 2px solid var(--btn-bg);
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn-secundary:hover {
+  background-color: var(--btn-hover);
+  border-color: var(--btn-hover);
+}
+
+.main-footer {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  text-align: center;
+  padding: 25px 0;
+  margin-top: 50px;
+  border-top: 2px solid var(--text-dark);
+}
+
+.contact-section {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  padding: 80px 20px;
+}
+
+.contact-container {
+  display: flex;
+  gap: 50px;
+  max-width: 1200px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 280px;
+}
+
+.contact-info h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.contact-info p, .contact-info a {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  color: var(--text-dark);
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  color: var(--btn-bg);
+}
+
+.contact-form {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-form h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.contact-form label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 5px;
+  border: 1px solid var(--text-dark);
+  font-size: 1rem;
+  margin-bottom: 10px;
+  background-color: #fff0eb;
+  color: var(--text-dark);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 2px solid var(--btn-bg);
+}
+
+@media(max-width:900px){
+  .contact-container{
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero h1 { font-size: 2rem; }
+  .products h1 { font-size: 2rem; }
+  .contact-form h2, .contact-info h2 { font-size: 1.5rem; }
+}
